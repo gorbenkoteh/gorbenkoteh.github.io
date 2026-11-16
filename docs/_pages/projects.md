@@ -12,6 +12,15 @@ horizontal: false
 
 <!-- pages/projects.md -->
 <div class="projects">
+"OnSiteSeq Caps / caps.onsiteseq.io" (действующий)<br/>
+Реестр воспроизводимых вычислений из научных работ. Капсула — неизменяемый Docker-образ расчёта из статьи с постоянным идентификатором OnSiteSeq Caps ID. По нему любой исследователь проверит, что именно было посчитано, и повторит расчёт в OnSiteSeq Cloud.
+<br/><br/>
+<div class="row justify-content-sm-center">
+    <div class="col-sm-8 mt-3 mt-md-0">
+        {% include figure.liquid path="assets/img/projects/projects/caps.png" title="OnSiteSeq Caps — реестр воспроизводимых вычислений" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<br/><br/>
 "Soviet Era Museum / sovieteramuseum.com" (действующий)<br/>
 Виртуальный музей Советской эпохи. В процессе модернизации для китайской аудитории.
 <br/><br/>
