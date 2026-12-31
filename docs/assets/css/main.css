@@ -19,3 +19,14 @@
 .lang-toggle-item{display:flex;align-items:center}
 .lang-toggle{font-weight:700;font-size:0.8rem;letter-spacing:0.03em;line-height:1;padding:0.15rem 0.45rem !important;margin-left:0.35rem;border:1.5px solid var(--global-text-color);border-radius:0.35rem;color:var(--global-text-color) !important;transition:all 0.2s ease-in-out}
 .lang-toggle:hover{background-color:var(--global-hover-color);border-color:var(--global-hover-color);color:var(--global-hover-text-color) !important}
+/* Wide navigation; main page containers stay 800 px */
+#navbar > .container{max-width:1400px}
+@media(min-width: 1400px){#navbar .navbar-nav .nav-link{padding-left:0.5rem;padding-right:0.5rem;white-space:nowrap}}
+@media(min-width: 1200px) and (max-width: 1399.98px){
+  #navbar.navbar-expand-xl > .container{flex-wrap:wrap}
+  #navbar.navbar-expand-xl .navbar-toggler{display:block}
+  #navbar.navbar-expand-xl .navbar-collapse{display:none !important;flex-basis:100%}
+  #navbar.navbar-expand-xl .navbar-collapse.show{display:block !important}
+  #navbar.navbar-expand-xl .navbar-nav{flex-direction:column}
+  #navbar.navbar-expand-xl .navbar-nav .nav-link{padding-left:0;padding-right:0}
+}
