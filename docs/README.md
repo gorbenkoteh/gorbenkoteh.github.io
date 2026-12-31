@@ -76,6 +76,9 @@ gorbenkoteh.github.io_main/
 | `shortstories` | Рассказы (RU) |
 | `shortstories_en` | Short stories (EN) |
 | `shortstories_zh` | 故事 / рассказы (ZH) |
+| `inventor` | Изобретения (RU) |
+| `inventor_en` | Inventions (EN) |
+| `inventor_zh` | 发明 / изобретения (ZH) |
 
 ---
 
@@ -92,6 +95,7 @@ gorbenkoteh.github.io_main/
 **Что переведено:**
 - ✅ Навбар, переключатель, все статические страницы, UI-строки
 - ✅ Раздел рассказов и опубликованные переводы рассказов
+- ✅ Раздел «Изобретатель» и карточка модели Clair3 для P. oryzae (RU/EN/ZH)
 - ⚠️ Остальные карточки `_projects/` и посты `_posts/` — преимущественно на русском
 
 ---

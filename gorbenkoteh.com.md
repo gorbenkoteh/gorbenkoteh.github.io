@@ -124,7 +124,7 @@ docker run --rm -v "$PWD":/srv/jekyll -w /srv/jekyll \
 | Папка | Что это |
 |---|---|
 | `_pages/` | Страницы навбара (RU). EN-версии — в `_pages/en/` |
-| `_projects/` | Карточки для галерей. Поле `category`: `study`, `sport`, `video`, `teaching`, `volonter`, `about`, `projects` |
+| `_projects/` | Карточки для галерей. Поле `category`: `study`, `sport`, `video`, `teaching`, `volonter`, `about`, `projects`, `inventor` (+ `_en`/`_zh` для языковых версий) |
 | `_news/` | Короткие анонсы на главной |
 | `_posts/` | Посты блога (80+, в основном фото-репортажи, RU) |
 | `_bibliography/papers.bib` | Публикации (jekyll-scholar) |
@@ -136,7 +136,7 @@ docker run --rm -v "$PWD":/srv/jekyll -w /srv/jekyll \
 ## Двуязычность (RU + EN)
 
 **Обновление 2026-09: теперь ТРИ языка — RU + EN + ZH (中文).**
-- ZH-страницы: `_pages/zh/` (12 штук), permalink `/zh/...`, `lang: zh`.
+- ZH-страницы: `_pages/zh/` (13 штук), permalink `/zh/...`, `lang: zh`.
 - Переключатель в навбаре — **цикл RU → EN → 中文 → RU** через цепочку
   `lang_ref`: RU-страница → EN-версия, EN-страница → ZH-версия, ZH-страница → RU-версия.
   При добавлении новой страницы lang_ref всех трёх версий должны образовывать этот цикл.
@@ -157,7 +157,7 @@ docker run --rm -v "$PWD":/srv/jekyll -w /srv/jekyll \
   - для главной: RU = `/`, EN = `/en/`
 - **EN-страницы:** `_pages/en/*` с permalink `/en/...`
   - `index.html, about, projects, graduatethesis, publications, blog,
-    teaching, study, video, sport, profiles(volonter)`
+    teaching, study, video, sport, profiles(volonter), inventor`
 - **UI-строки** в `_layouts/about.liquid` завязаны на `current_lang`
   (News/Новости, Latest posts/Последние публикации).
 - CSS переключателя дописан в конец `assets/css/main.css` (`.lang-toggle`).
